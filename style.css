@@ -1,0 +1,22 @@
+body {
+  background-color: #f5f6fa;
+}
+
+.form-box {
+  max-width: 480px;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.list-group-item .amount-income {
+  color: #198754;
+  font-weight: 600;
+}
+
+.list-group-item .amount-expense {
+  color: #dc3545;
+  font-weight: 600;
+}
